@@ -371,6 +371,7 @@ apteline-pl.shop
 apteline.bemarket.shop
 apteline.deal-pl.shop
 apteline.ecipo.life
+apteline.hervisale.shop
 apteline.shop
 aranzujemy.co.pl
 asmsalesforce.pl
@@ -674,6 +675,7 @@ hbomax.xinloc.com
 headlinex.hvmtdby.com
 heathwood.info
 hectv.numpet.com
+hervisale.shop
 heutede.numpet.com
 histats.com
 historychannel.xinloc.com
@@ -1369,6 +1371,7 @@ www.apteline-pl.sbs
 www.apteline-pl.shop
 www.apteline.bemarket.shop
 www.apteline.ecipo.life
+www.apteline.hervisale.shop
 www.apteline.shop
 www.auradelunadao.com
 www.azontree.com
@@ -1388,6 +1391,7 @@ www.fusiondigest.com
 www.glampress.pl
 www.grzmotnij.pl
 www.heathwood.info
+www.hervisale.shop
 www.hit.stat24.com
 www.hoanhxinh.com
 www.hukfi.com
