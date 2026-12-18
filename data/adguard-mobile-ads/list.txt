@@ -256,6 +256,7 @@ api.bridgeoos.com
 api.brs.intl.miui.com
 api.cloudmobi.net
 api.fusepowered.com
+api.haobird.site
 api.itpub.cloud
 api.kickoffo.site
 api.mediation.amberweather.com
@@ -582,6 +583,7 @@ medialand.ru
 mediation.goog
 mediation.unity3d.com
 meendocash.com
+meta.rtb.hurelax.com
 metamx.com
 mgage.com
 mi.gdt.qq.com
